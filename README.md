@@ -8,9 +8,9 @@ The project aims to develop a centralized system for
 monitoring and analyzing website SEO performance.
 
 ## Project Team
-- Bahaa Aql
 - Ahmed Bakri
-
+- Bahaa Aqel
+  
 ## Academic Supervisor
 - Dr. Noa Cohen
 
