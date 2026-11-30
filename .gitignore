@@ -1,0 +1,33 @@
+# Environment files and local configuration
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+*.local
+.envrc
+.direnv/
+.npmrc
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Dependencies, build results, and caches
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+.npm-cache/
+
+# Logs and operating system files
+*.log
+logs/
+.DS_Store
+Thumbs.db
