@@ -1,0 +1,24 @@
+{
+  "explorer.excludeGitIgnore": false,
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/dist-ssr": true,
+    "**/.vite": true,
+    "**/.npm-cache": true,
+    "**/package-lock.json": true,
+    "**/npm-shrinkwrap.json": true,
+    "**/eslint.config.*": true,
+    "**/.eslintrc": true,
+    "**/.eslintrc.*": true,
+    "**/.eslintignore": true,
+    "**/prettier.config.*": true,
+    "**/.prettierrc": true,
+    "**/.prettierrc.*": true,
+    "**/.prettierignore": true,
+    "**/tsconfig.json": true,
+    "**/tsconfig.*.json": true,
+    "**/*.tsbuildinfo": true,
+    ".vscode": true
+  }
+}
