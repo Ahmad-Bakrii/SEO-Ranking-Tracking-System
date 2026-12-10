@@ -4,13 +4,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npm run build --workspace=@aios/shared && node --watch src/index.ts",
+    "dev": "pnpm --filter @aios/shared run build && node --watch src/index.ts",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@aios/shared": "0.1.0"
+    "@aios/shared": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.0.0"

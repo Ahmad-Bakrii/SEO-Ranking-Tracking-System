@@ -9,6 +9,7 @@ export default defineConfig(
     '**/dist-ssr/**',
     '**/coverage/**',
     '.npm-cache/**',
+    '**/.pnpm-store/**',
   ]),
   {
     files: ['**/*.{js,mjs}'],
