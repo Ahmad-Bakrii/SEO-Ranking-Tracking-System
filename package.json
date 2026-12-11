@@ -1,24 +1,20 @@
 {
   "name": "aios-seo-monorepo",
   "private": true,
-  "workspaces": [
-    "packages/shared",
-    "server",
-    "client"
-  ],
+  "packageManager": "pnpm@11.25.0",
   "engines": {
     "node": "^22.18.0 || >=24"
   },
   "scripts": {
-    "dev": "npm run dev:client",
-    "dev:client": "npm run dev --workspace=client",
-    "dev:server": "npm run dev --workspace=server",
-    "build": "npm run build --workspaces",
-    "start:server": "npm run start --workspace=server",
+    "dev": "pnpm --filter aios-seo-client --filter @aios/server --parallel run dev",
+    "dev:client": "pnpm --filter aios-seo-client run dev",
+    "dev:server": "pnpm --filter @aios/server run dev",
+    "build": "pnpm -r run build",
+    "start:server": "pnpm --filter @aios/server run start",
     "lint": "eslint . --max-warnings 0",
-    "typecheck": "npm run typecheck --workspaces",
-    "format": "prettier --write \"package.json\" \"tsconfig.base.json\" \"prettier.config.mjs\" \"eslint.config.mjs\" \"{client,server,packages/shared}/**/*.{js,jsx,ts,tsx,json,html}\"",
-    "format:check": "prettier --check \"package.json\" \"tsconfig.base.json\" \"prettier.config.mjs\" \"eslint.config.mjs\" \"{client,server,packages/shared}/**/*.{js,jsx,ts,tsx,json,html}\""
+    "typecheck": "pnpm -r run typecheck",
+    "format": "prettier --write \"package.json\" \"pnpm-workspace.yaml\" \"tsconfig.base.json\" \"prettier.config.mjs\" \"eslint.config.mjs\" \"{client,server,packages/shared}/**/*.{js,jsx,ts,tsx,json,html}\"",
+    "format:check": "prettier --check \"package.json\" \"pnpm-workspace.yaml\" \"tsconfig.base.json\" \"prettier.config.mjs\" \"eslint.config.mjs\" \"{client,server,packages/shared}/**/*.{js,jsx,ts,tsx,json,html}\""
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",

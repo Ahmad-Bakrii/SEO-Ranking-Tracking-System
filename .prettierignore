@@ -1,5 +1,6 @@
 **/dist/
 **/dist-ssr/
 **/coverage/
-**/package-lock.json
+pnpm-lock.yaml
+.pnpm-store/
 .npm-cache/

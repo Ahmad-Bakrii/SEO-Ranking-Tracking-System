@@ -25,6 +25,7 @@ build/
 coverage/
 .vite/
 .npm-cache/
+.pnpm-store/
 
 # Logs and operating system files
 *.log
